@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>广州鑫汇泉化工有限公司 - 纤维素醚与乳胶粉产品中心</title>
+    <script src="load-content.js" defer></script>
+    <style>
+        :root {
+            --primary-color: #0066cc;
+            --secondary-color: #4caf50;
+            --light-bg: #f8f9fa;
+            --border-color: #e0e0e0;
+            --text-dark: #333;
+            --text-light: #666;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: "Microsoft YaHei", "Segoe UI", Arial, sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+            background-color: #fff;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* 顶部导航 */
+        .header {
+            background: linear-gradient(135deg, var(--primary-color), #004d99);
+            color: white;
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        .logo-section {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 1rem;
+        }
+        
+        .company-name {
+            font-size: 1.8rem;
+            font-weight: bold;
+        }
+        
+        .company-tagline {
+            font-size: 0.9rem;
+            opacity: 0.9;
+        }
+        
+        .nav-menu {
+            display: flex;
+            gap: 2rem;
+            flex-wrap: wrap;
+        }
+        
+        .nav-menu a {
+            color: white;
+            text-decoration: none;
+            padding: 0.5rem 1rem;
+            border-radius: 4px;
+            transition: background 0.3s;
+        }
+        
+        .nav-menu a:hover {
+            background: rgba(255,255,255,0.1);
+        }
+        
+        /* 英雄区域 */
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('images/hpmc-hanmudan.jpg') center/cover;
+            color: white;
+            text-align: center;
+            padding: 4rem 1rem;
+            margin-bottom: 3rem;
+        }
+        
+        .hero h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        /* 产品展示 */
+        .section-title {
+            text-align: center;
+            margin: 3rem 0 2rem;
+            color: var(--primary-color);
+            font-size: 2rem;
+            position: relative;
+        }
+        
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 80px;
+            height: 3px;
+            background: var(--secondary-color);
+            margin: 10px auto;
+        }
+        
+        /* 核心产品 */
+        .core-products {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(500px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+        
+        .product-card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+        
+        .product-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .product-image {
+            height: 300px;
+            overflow: hidden;
+        }
+        
+        .product-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s;
+        }
+        
+        .product-card:hover .product-image img {
+            transform: scale(1.05);
+        }
+        
+        .product-info {
+            padding: 1.5rem;
+        }
+        
+        .product-info h3 {
+            color: var(--primary-color);
+            margin-bottom: 0.5rem;
+        }
+        
+        .product-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin: 0.5rem 0;
+        }
+        
+        .tag {
+            background: var(--light-bg);
+            padding: 0.2rem 0.8rem;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            color: var(--text-light);
+        }
+        
+        /* 配套产品 */
+        .support-products {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+        
+        .support-card {
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+        }
+        
+        .support-image {
+            height: 200px;
+            overflow: hidden;
+        }
+        
+        .support-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .support-info {
+            padding: 1rem;
+        }
+        
+        /* 技术参数 */
+        .tech-specs {
+            background: var(--light-bg);
+            padding: 3rem 0;
+            margin: 3rem 0;
+        }
+        
+        .specs-table {
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        
+        th, td {
+            padding: 1rem;
+            text-align: left;
+            border-bottom: 1px solid var(--border-color);
+        }
+        
+        th {
+            background: var(--primary-color);
+            color: white;
+        }
+        
+        tr:nth-child(even) {
+            background: var(--light-bg);
+        }
+        
+        /* 联系方式 */
+        .contact-section {
+            background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+            padding: 3rem 0;
+            margin: 3rem 0;
+        }
+        
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+        
+        .contact-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        
+        .contact-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            color: var(--primary-color);
+        }
+        
+        /* 页脚 */
+        .footer {
+            background: var(--text-dark);
+            color: white;
+            padding: 3rem 0 1.5rem;
+            margin-top: 3rem;
+        }
+        
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+        
+        .copyright {
+            text-align: center;
+            padding-top: 1.5rem;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            font-size: 0.9rem;
+            opacity: 0.8;
+        }
+        
+        /* 响应式设计 */
+        @media (max-width: 768px) {
+            .container {
+                padding: 0 15px;
+            }
+            
+            .core-products {
+                grid-template-columns: 1fr;
+            }
+            
+            .hero h1 {
+                font-size: 2rem;
+            }
+            
+            .hero {
+                padding: 3rem 1rem;
+            }
+            
+            .nav-menu {
+                gap: 1rem;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .section-title {
+                font-size: 1.5rem;
+            }
+            
+            .product-card, .support-card {
+                margin: 0 -15px;
+                border-radius: 0;
+            }
+            
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- 顶部导航 -->
+    <header class="header">
+        <div class="container">
+            <div class="logo-section">
+                <div>
+                    <div class="company-name">加载中...</div>
+                    <div class="company-tagline">加载中...</div>
+                </div>
+            </div>
+            <nav class="nav-menu">
+                <a href="#products">产品中心</a>
+                <a href="#specs">技术参数</a>
+                <a href="#applications">应用领域</a>
+                <a href="#contact">联系我们</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 英雄区域 -->
+    <section class="hero">
+        <div class="container">
+            <h1>专业建筑化工产品解决方案</h1>
+            <p>提供高品质纤维素醚、可再分散乳胶粉及相关配套产品，助力建筑行业高质量发展</p>
+        </div>
+    </section>
+
+    <!-- 产品中心 -->
+    <div class="container">
+        <h2 class="section-title" id="products">核心产品系列</h2>
+        
+        <div class="core-products">
+            <!-- 核心产品将由JavaScript动态加载 -->
+            <div style="text-align: center; padding: 2rem; color: #666;">
+                正在加载产品信息...
+            </div>
+        </div>
+
+        <h2 class="section-title">配套产品系列</h2>
+        
+        <div class="support-products">
+            <!-- 配套产品将由JavaScript动态加载 -->
+            <div style="text-align: center; padding: 2rem; color: #666;">
+                正在加载配套产品信息...
+            </div>
+        </div>
+
+        <!-- 技术参数 -->
+        <section class="tech-specs" id="specs">
+            <div class="container">
+                <h2 class="section-title">产品技术参数对比</h2>
+                <div class="specs-table">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>产品类型</th>
+                                <th>化学类型</th>
+                                <th>外观形态</th>
+                                <th>主要功能</th>
+                                <th>应用领域</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <!-- 技术参数将由JavaScript动态加载 -->
+                            <tr>
+                                <td colspan="5" style="text-align: center; padding: 2rem; color: #666;">
+                                    正在加载技术参数...
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- 应用领域 -->
+        <section id="applications">
+            <h2 class="section-title">主要应用领域</h2>
+            <div class="support-products">
+                <!-- 应用领域将由JavaScript动态加载 -->
+                <div style="text-align: center; padding: 2rem; color: #666;">
+                    正在加载应用领域信息...
+                </div>
+            </div>
+        </section>
+
+        <!-- 联系方式 -->
+        <section class="contact-section" id="contact">
+            <div class="container">
+                <h2 class="section-title">联系我们</h2>
+                <div class="contact-grid">
+                    <div class="contact-card">
+                        <div class="contact-icon">📞</div>
+                        <h3>联系电话</h3>
+                        <p style="font-size: 1.5rem; font-weight: bold; margin: 1rem 0; color: var(--primary-color);">
+                            加载中...
+                        </p>
+                        <p>加载中...</p>
+                        <p>加载中...</p>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <div class="contact-icon">🏢</div>
+                        <h3>公司地址</h3>
+                        <p style="margin: 1rem 0; line-height: 1.8;">
+                            <strong>加载中...</strong><br>
+                            加载中...
+                        </p>
+                        <p>加载中...</p>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <div class="contact-icon">📦</div>
+                        <h3>仓储地址</h3>
+                        <p style="margin: 1rem 0; line-height: 1.8;">
+                            加载中...<br>
+                            加载中...
+                        </p>
+                        <p>加载中...</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div>
+                    <h3>关于我们</h3>
+                    <p>加载中...</p>
+                </div>
+                <div>
+                    <h3>产品系列</h3>
+                    <ul style="list-style: none; padding-left: 0;">
+                        <li>• HPMC纤维素醚系列</li>
+                        <li>• 可再分散乳胶粉系列</li>
+                        <li>• 干粉消泡剂系列</li>
+                        <li>• 淀粉醚系列</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>快速链接</h3>
+                    <ul style="list-style: none; padding-left: 0;">
+                        <li><a href="#products" style="color: white; text-decoration: none;">产品中心</a></li>
+                        <li><a href="#specs" style="color: white; text-decoration: none;">技术参数</a></li>
+                        <li><a href="#applications" style="color: white; text-decoration: none;">应用领域</a></li>
+                        <li><a href="#contact" style="color: white; text-decoration: none;">联系我们</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>© 2026 广州鑫汇泉化工有限公司 版权所有</p>
+                <p>本网站内容可在飞书文档中编辑更新，确保信息准确性和时效性</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

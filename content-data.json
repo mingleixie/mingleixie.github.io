@@ -1,0 +1,145 @@
+{
+  "company_info": {
+    "name": "广州鑫汇泉化工有限公司",
+    "tagline": "专业建筑化工产品供应商 | 品质保证 服务周到",
+    "description": "广州鑫汇泉化工有限公司是专业的建筑化工产品供应商，致力于为客户提供高品质的纤维素醚、乳胶粉及相关配套产品。"
+  },
+  "contact_info": {
+    "phone": "153-3538-0977",
+    "phone_display": "153-3538-0977",
+    "work_hours": "工作日 8:30-17:30",
+    "phone_description": "欢迎来电咨询产品详情和技术支持",
+    "company_address_title": "公司地址",
+    "company_address": "广州市天河区燕岭路89号2901室",
+    "company_address_description": "商务洽谈、样品领取、技术支持",
+    "warehouse_address_title": "仓储地址",
+    "warehouse_address": "广州市黄浦区开发大道1333号骏鸿物流园一号库",
+    "warehouse_address_description": "现货库存、物流配送、仓储服务"
+  },
+  "core_products": [
+    {
+      "id": "hpmc",
+      "name": "汉牡丹HPMC纤维素醚",
+      "image": "images/hpmc-hanmudan.jpg",
+      "alt_text": "汉牡丹HPMC纤维素醚产品包装",
+      "tags": ["羟丙基甲基纤维素", "ISO认证", "PICC承保", "CCTV展播品牌"],
+      "description": "高品质羟丙基甲基纤维素(HPMC)，具有优异的增稠、保水、粘结性能，广泛应用于砌筑砂浆、外墙保温、瓷砖粘接等领域。",
+      "features": "高保水性、良好施工性、抗垂挂性优异、开放时间长"
+    },
+    {
+      "id": "latex_powder",
+      "name": "光大泰维可再分散性乳胶粉",
+      "image": "images/latex-powder-guangda.jpg",
+      "alt_text": "光大泰维可再分散性乳胶粉",
+      "tags": ["乙烯·醋酸乙烯共聚物", "山东光大泰维", "净重25KGS"],
+      "description": "优质可再分散乳胶粉，遇水乳化后形成聚合物膜，显著提高材料粘结力、柔韧性和耐水性。",
+      "features": "粘结力强、柔韧性好、耐水性优异、施工性能佳"
+    }
+  ],
+  "support_products": [
+    {
+      "id": "eva_latex",
+      "name": "EVA可再分散乳胶粉",
+      "image": "images/latex-powder-eva.jpg",
+      "alt_text": "EVA可再分散乳胶粉",
+      "description": "乙烯·醋酸乙烯共聚物，提高材料粘结强度和耐候性"
+    },
+    {
+      "id": "defoamer",
+      "name": "至秦干粉消泡剂 D-838",
+      "image": "images/defoamer.jpg",
+      "alt_text": "至秦干粉消泡剂 D-838",
+      "description": "新型高效干粉消泡剂，有效消除砂浆气泡，提高表面质量"
+    },
+    {
+      "id": "starch_ether",
+      "name": "羟丙基淀粉醚 HPS",
+      "image": "images/starch-ether.jpg",
+      "alt_text": "羟丙基淀粉醚 HPS",
+      "description": "HPS-150，羟丙基改性淀粉醚，改善施工性和抗滑移性"
+    }
+  ],
+  "technical_specs": [
+    {
+      "product_type": "HPMC纤维素醚",
+      "chemical_type": "羟丙基甲基纤维素",
+      "appearance": "白色或类白色粉末",
+      "main_function": "增稠、保水、粘结",
+      "applications": "砌筑砂浆、外墙保温、瓷砖粘接"
+    },
+    {
+      "product_type": "可再分散乳胶粉",
+      "chemical_type": "乙烯·醋酸乙烯共聚物",
+      "appearance": "白色可流动粉末",
+      "main_function": "粘结增强、柔韧性、耐水性",
+      "applications": "自流平、耐水腻子、防水砂浆"
+    },
+    {
+      "product_type": "干粉消泡剂",
+      "chemical_type": "有机硅/聚醚复合",
+      "appearance": "白色或淡黄色粉末",
+      "main_function": "消除气泡、提高表面质量",
+      "applications": "各类干粉砂浆、腻子"
+    },
+    {
+      "product_type": "淀粉醚",
+      "chemical_type": "羟丙基淀粉醚",
+      "appearance": "白色粉末",
+      "main_function": "改善施工性、抗滑移",
+      "applications": "薄层砂浆、瓷砖胶"
+    }
+  ],
+  "applications": [
+    {
+      "name": "砌筑砂浆",
+      "icon": "🏗️",
+      "description": "提高保水性，改善施工性，增强粘结强度"
+    },
+    {
+      "name": "外墙保温系统",
+      "icon": "🧱",
+      "description": "提供优异粘结性能和耐候性"
+    },
+    {
+      "name": "瓷砖粘接剂",
+      "icon": "🧱",
+      "description": "增强粘结力，减少滑移，提高施工效率"
+    },
+    {
+      "name": "自流平砂浆",
+      "icon": "📐",
+      "description": "改善流动性和表面平整度"
+    },
+    {
+      "name": "耐水腻子",
+      "icon": "🎨",
+      "description": "提高耐水性和粘结强度"
+    },
+    {
+      "name": "防水砂浆",
+      "icon": "💧",
+      "description": "增强防水性能和耐久性"
+    }
+  ],
+  "footer_links": {
+    "about_us": "广州鑫汇泉化工有限公司是专业的建筑化工产品供应商，致力于为客户提供高品质的纤维素醚、乳胶粉及相关配套产品。",
+    "product_series": [
+      "HPMC纤维素醚系列",
+      "可再分散乳胶粉系列",
+      "干粉消泡剂系列",
+      "淀粉醚系列"
+    ],
+    "quick_links": [
+      {"name": "产品中心", "anchor": "#products"},
+      {"name": "技术参数", "anchor": "#specs"},
+      {"name": "应用领域", "anchor": "#applications"},
+      {"name": "联系我们", "anchor": "#contact"}
+    ]
+  },
+  "copyright": {
+    "year": "2026",
+    "company": "广州鑫汇泉化工有限公司",
+    "update_note": "本网站内容可在飞书文档中编辑更新，确保信息准确性和时效性"
+  },
+  "last_updated": "2026-04-10"
+}

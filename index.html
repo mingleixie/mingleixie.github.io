@@ -82,7 +82,7 @@
         
         /* 英雄区域 */
         .hero {
-            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('images/hpmc-hanmudan.jpg') center/cover;
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('images/hpmc-loading.jpg') center/cover;
             color: white;
             text-align: center;
             padding: 4rem 1rem;
@@ -121,7 +121,7 @@
         /* 核心产品 */
         .core-products {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(500px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
             gap: 2rem;
             margin-bottom: 3rem;
         }
@@ -292,6 +292,22 @@
             opacity: 0.8;
         }
         
+        /* 仓储实拍 */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 1rem;
+            margin-bottom: 3rem;
+        }
+        
+        .gallery-grid img {
+            width: 100%;
+            height: 240px;
+            object-fit: cover;
+            border-radius: 8px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+        }
+        
         /* 响应式设计 */
         @media (max-width: 768px) {
             .container {
@@ -345,6 +361,7 @@
                 <a href="#products">产品中心</a>
                 <a href="#specs">技术参数</a>
                 <a href="#applications">应用领域</a>
+                <a href="#gallery">仓储实拍</a>
                 <a href="#contact">联系我们</a>
             </nav>
         </div>
@@ -354,7 +371,7 @@
     <section class="hero">
         <div class="container">
             <h1>专业建筑化工产品解决方案</h1>
-            <p>提供高品质纤维素醚、可再分散乳胶粉及相关配套产品，助力建筑行业高质量发展</p>
+            <p>提供高品质纤维素醚、可再分散性乳胶粉、PVA 与工程纤维，广州黄埔常备现货，珠三角当日订单当日到达</p>
         </div>
     </section>
 
@@ -406,6 +423,16 @@
             </div>
         </section>
 
+        <!-- 仓储与发运实拍 -->
+        <section id="gallery">
+            <h2 class="section-title">仓储与发运实拍</h2>
+            <div class="gallery-grid">
+                <img src="images/hpmc-pallet.jpg" alt="HPMC整托码垛库存" loading="lazy">
+                <img src="images/hpmc-loading.jpg" alt="HPMC整托装柜发运" loading="lazy">
+                <img src="images/rdp-pallet.jpg" alt="可再分散乳胶粉托盘库存" loading="lazy">
+                <img src="images/rdp-stack.jpg" alt="乳胶粉仓库堆垛" loading="lazy">
+            </div>
+        </section>
         <!-- 应用领域 -->
         <section id="applications">
             <h2 class="section-title">主要应用领域</h2>
@@ -485,7 +512,7 @@
             </div>
             <div class="copyright">
                 <p>© 2026 广州鑫汇泉化工有限公司 版权所有</p>
-                <p>本网站内容可在飞书文档中编辑更新，确保信息准确性和时效性</p>
+                <p>粤ICP备XXXXXXXX号</p>
             </div>
         </div>
     </footer>

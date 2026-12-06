@@ -1,48 +1,57 @@
 {
   "company_info": {
     "name": "广州鑫汇泉化工有限公司",
-    "tagline": "专业建筑化工产品供应商 | 品质保证 服务周到",
-    "description": "广州鑫汇泉化工有限公司是专业的建筑化工产品供应商，致力于为客户提供高品质的纤维素醚、乳胶粉及相关配套产品。"
+    "tagline": "羟丙基甲基纤维素醚 · 可再分散性乳胶粉 · PVA · 工程纤维 —— 广州现货，珠三角当日订单当日到达",
+    "description": "广州鑫汇泉化工有限公司专注建筑干粉砂浆原材料供应与技术服务，主营羟丙基甲基纤维素醚（HPMC）、可再分散性乳胶粉（VAE/RDP）、聚乙烯醇（PVA）、工程纤维等品类，在广州黄埔设仓常备现货，珠三角地区当日订单当日到达，为砂浆、瓷砖胶、腻子、外墙保温客户提供样品测试、配方调整与稳定供货。"
   },
   "contact_info": {
     "phone": "153-3538-0977",
     "phone_display": "153-3538-0977",
     "work_hours": "工作日 8:30-17:30",
-    "phone_description": "欢迎来电咨询产品详情和技术支持",
-    "company_address_title": "公司地址",
+    "phone_description": "产品咨询、样品申请、技术支持（微信同号）；珠三角当日订单当日到达",
+    "company_address_title": "商务地址",
     "company_address": "广州市天河区燕岭路89号2901室",
     "company_address_description": "商务洽谈、样品领取、技术支持",
     "warehouse_address_title": "仓储地址",
-    "warehouse_address": "广州市黄浦区开发大道1333号骏鸿物流园一号库",
-    "warehouse_address_description": "现货库存、物流配送、仓储服务"
+    "warehouse_address": "广州市黄埔区开发大道1333号骏鸿物流园一号库",
+    "warehouse_address_description": "现货库存、物流配送、当日发运"
   },
   "core_products": [
     {
       "id": "hpmc",
-      "name": "汉牡丹HPMC纤维素醚",
-      "image": "images/hpmc-hanmudan.jpg",
-      "alt_text": "汉牡丹HPMC纤维素醚产品包装",
-      "tags": ["羟丙基甲基纤维素", "ISO认证", "PICC承保", "CCTV展播品牌"],
-      "description": "高品质羟丙基甲基纤维素(HPMC)，具有优异的增稠、保水、粘结性能，广泛应用于砌筑砂浆、外墙保温、瓷砖粘接等领域。",
-      "features": "高保水性、良好施工性、抗垂挂性优异、开放时间长"
+      "name": "汉牡丹 HPMC 纤维素醚（牌号 8106）",
+      "image": "images/hpmc-bag.jpg",
+      "alt_text": "汉牡丹HPMC纤维素醚25kg包装",
+      "tags": ["羟丙基甲基纤维素", "牌号 8106", "净重 25kg", "所供品牌 ISO 9001 / 14001 认证", "品牌方 PICC 产品责任险承保", "CCTV 展播品牌"],
+      "description": "汉牡丹 HPMC，25kg/袋，具备增稠、保水、粘结性能，适用于砌筑砂浆、外墙保温、瓷砖粘接等干粉砂浆体系；整托现货，可寄样测试。",
+      "features": "高保水性、施工性好、抗垂挂、开放时间长"
     },
     {
       "id": "latex_powder",
-      "name": "光大泰维可再分散性乳胶粉",
-      "image": "images/latex-powder-guangda.jpg",
-      "alt_text": "光大泰维可再分散性乳胶粉",
-      "tags": ["乙烯·醋酸乙烯共聚物", "山东光大泰维", "净重25KGS"],
-      "description": "优质可再分散乳胶粉，遇水乳化后形成聚合物膜，显著提高材料粘结力、柔韧性和耐水性。",
+      "name": "光大泰维 可再分散性乳胶粉",
+      "image": "images/rdp-bag.jpg",
+      "alt_text": "光大泰维可再分散性乳胶粉25kg包装",
+      "tags": ["乙烯·醋酸乙烯共聚物", "净重 25kg", "可中性包装"],
+      "description": "优质可再分散性乳胶粉，遇水再分散形成聚合物膜，提高砂浆粘结力、柔韧性与耐水性；支持中性包装，适合贴牌与工程批量供货。",
       "features": "粘结力强、柔韧性好、耐水性优异、施工性能佳"
+    },
+    {
+      "id": "pva",
+      "name": "聚乙烯醇 PVA（建筑级）",
+      "image": "images/pva-bag.jpg",
+      "alt_text": "聚乙烯醇PVA 25kg包装",
+      "tags": ["聚乙烯醇", "净重 25kg", "腻子 / 砂浆增粘", "可寄样测试"],
+      "description": "聚乙烯醇（PVA）粉末，25kg/袋，用于腻子、瓷砖胶及干粉砂浆体系，提升体系增粘性与施工手感，可与 HPMC、淀粉醚复配使用；广州现货供应。",
+      "features": "增粘性好、改善施工手感、与纤维素醚复配稳定"
     }
   ],
   "support_products": [
     {
       "id": "eva_latex",
-      "name": "EVA可再分散乳胶粉",
-      "image": "images/latex-powder-eva.jpg",
-      "alt_text": "EVA可再分散乳胶粉",
-      "description": "乙烯·醋酸乙烯共聚物，提高材料粘结强度和耐候性"
+      "name": "EVA 可再分散乳胶粉",
+      "image": "images/rdp-neutral-bag.jpg",
+      "alt_text": "EVA可再分散乳胶粉中性包装",
+      "description": "乙烯·醋酸乙烯共聚物，中性包装 25kg/袋，可贴牌，提高材料粘结强度和耐候性"
     },
     {
       "id": "defoamer",
@@ -54,25 +63,46 @@
     {
       "id": "starch_ether",
       "name": "羟丙基淀粉醚 HPS",
-      "image": "images/starch-ether.jpg",
-      "alt_text": "羟丙基淀粉醚 HPS",
-      "description": "HPS-150，羟丙基改性淀粉醚，改善施工性和抗滑移性"
+      "image": "images/hps-bag.jpg",
+      "alt_text": "羟丙基淀粉醚HPS 25kg包装",
+      "description": "HPS 羟丙基淀粉醚，25kg/袋，改善砂浆施工性与抗滑移性"
+    },
+    {
+      "id": "engineering_fibre",
+      "name": "工程纤维（砂浆抗裂增强）",
+      "image": "images/fibre-loading.jpg",
+      "alt_text": "工程纤维整柜发运",
+      "description": "用于砂浆、保温系统抗裂增强的工程纤维，整柜批量供应，规格与用量可来电咨询"
     }
   ],
   "technical_specs": [
     {
-      "product_type": "HPMC纤维素醚",
+      "product_type": "汉牡丹 HPMC（8106）",
       "chemical_type": "羟丙基甲基纤维素",
-      "appearance": "白色或类白色粉末",
+      "appearance": "白色或类白色粉末（25kg/袋）",
       "main_function": "增稠、保水、粘结",
       "applications": "砌筑砂浆、外墙保温、瓷砖粘接"
     },
     {
-      "product_type": "可再分散乳胶粉",
+      "product_type": "可再分散性乳胶粉（VAE）",
       "chemical_type": "乙烯·醋酸乙烯共聚物",
-      "appearance": "白色可流动粉末",
+      "appearance": "白色可流动粉末（25kg/袋）",
       "main_function": "粘结增强、柔韧性、耐水性",
       "applications": "自流平、耐水腻子、防水砂浆"
+    },
+    {
+      "product_type": "聚乙烯醇（PVA）",
+      "chemical_type": "聚乙烯醇",
+      "appearance": "白色粉末（25kg/袋）",
+      "main_function": "增粘、改善施工性",
+      "applications": "腻子、瓷砖胶、干粉砂浆"
+    },
+    {
+      "product_type": "工程纤维",
+      "chemical_type": "合成纤维",
+      "appearance": "束状短纤维（按规格分装）",
+      "main_function": "抗裂增强、减少收缩裂缝",
+      "applications": "抹面砂浆、保温系统、地坪"
     },
     {
       "product_type": "干粉消泡剂",
@@ -82,9 +112,9 @@
       "applications": "各类干粉砂浆、腻子"
     },
     {
-      "product_type": "淀粉醚",
+      "product_type": "羟丙基淀粉醚（HPS）",
       "chemical_type": "羟丙基淀粉醚",
-      "appearance": "白色粉末",
+      "appearance": "白色粉末（25kg/袋）",
       "main_function": "改善施工性、抗滑移",
       "applications": "薄层砂浆、瓷砖胶"
     }
@@ -122,10 +152,12 @@
     }
   ],
   "footer_links": {
-    "about_us": "广州鑫汇泉化工有限公司是专业的建筑化工产品供应商，致力于为客户提供高品质的纤维素醚、乳胶粉及相关配套产品。",
+    "about_us": "广州鑫汇泉化工有限公司专注建筑干粉砂浆原材料供应与技术服务，广州黄埔设仓现货供应羟丙基甲基纤维素醚、可再分散性乳胶粉、PVA、工程纤维、羟丙基淀粉醚、干粉消泡剂，珠三角当日订单当日到达。",
     "product_series": [
       "HPMC纤维素醚系列",
       "可再分散乳胶粉系列",
+      "PVA 聚乙烯醇系列",
+      "工程纤维系列",
       "干粉消泡剂系列",
       "淀粉醚系列"
     ],
@@ -133,13 +165,14 @@
       {"name": "产品中心", "anchor": "#products"},
       {"name": "技术参数", "anchor": "#specs"},
       {"name": "应用领域", "anchor": "#applications"},
+      {"name": "仓储实拍", "anchor": "#gallery"},
       {"name": "联系我们", "anchor": "#contact"}
     ]
   },
   "copyright": {
     "year": "2026",
     "company": "广州鑫汇泉化工有限公司",
-    "update_note": "本网站内容可在飞书文档中编辑更新，确保信息准确性和时效性"
+    "update_note": "粤ICP备XXXXXXXX号"
   },
-  "last_updated": "2026-04-10"
+  "last_updated": "2026-12-06"
 }
